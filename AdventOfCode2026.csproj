@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Folder Include="Input\D1\" />
+    <Folder Include="Input\D2\" />
   </ItemGroup>
 
 </Project>
