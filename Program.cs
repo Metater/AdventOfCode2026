@@ -4,8 +4,8 @@ Console.WriteLine("Hello, World!");
 
 
 
-string[] lines = ReadAllLines("Input/D2/input.txt");
-D2P2 part = new();
+string[] lines = ReadAllLines("Input/D3/input.txt");
+D3P1 part = new();
 part.Run(lines);
 
 static string[] ReadAllLines(string relativePath)
